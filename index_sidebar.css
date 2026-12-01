@@ -418,10 +418,11 @@ main {
 }
 
 .footer-section {
-    display: block;
+    display: inherit;
     flex-direction: column;
     gap: 10px;
 	margin: 0 auto;
+	align-items: center;
 }
 
 .footer-section img {
