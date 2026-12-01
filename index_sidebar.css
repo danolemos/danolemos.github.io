@@ -72,7 +72,7 @@ main {
 .botao {
     width: 200px;
     height: 150px;
-    padding: 0;
+    padding: 10px;
     border: none;
     background: transparent;
     cursor: pointer;
