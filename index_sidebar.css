@@ -483,7 +483,7 @@ main {
 }
 
 .faixa-preta {
-    width: 100%;
+    width: auto;
 	height: 150px;
     margin-left: calc(50% - 50vw);
     background-color: black;
